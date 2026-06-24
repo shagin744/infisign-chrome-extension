@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "MPWA Spotify Autofill",
+  "version": "1.0.0",
+  "description": "Autofill Spotify email and password from apps.json",
+
+  "permissions": ["tabs", "activeTab", "storage", "scripting"],
+
+  "host_permissions": [
+    "https://accounts.spotify.com/*"
+  ],
+
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["https://accounts.spotify.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Saved Logins"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "status": true,
+  "data": [
+    {
+      "_id": "6a38f90f43cfb5154a545648",
+      "appName": "Spotify 11",
+      "authType": "MPWA",
+      "status": "Active",
+      "signinUrl": "https://accounts.spotify.com/en/login",
+      "appUrl": "https://accounts.spotify.com/en/login",
+      "masterAccount": [
+        {
+          "nickName": "Shagin",
+          "accountName": "kingslinsamuval@gmail.com",
+          "password": "11/11/2001"
+        }
+      ]
+    },
+    {
+      "_id": "69d8c5a838f24d91009cf4c8",
+      "appName": "Spotify",
+      "authType": "MPWA",
+      "status": "Active",
+      "signinUrl": "https://accounts.spotify.com/en-GB/login?continue=https%3A%2F%2Fopen.spotify.com%2F",
+      "appUrl": "https://accounts.spotify.com",
+      "masterAccount": [
+        {
+          "nickName": "Test",
+          "accountName": "john@thunai.ai",
+          "password": ""
+        }
+      ]
+    }
+  ],
+  "page": {
+    "size": 2,
+    "pageNumber": 0,
+    "totalElements": 2
+  },
+  "statusCode": 200
+}
